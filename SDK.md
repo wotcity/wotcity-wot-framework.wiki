@@ -33,9 +33,9 @@ Server.WebsocketBroker.start();
 
 ### new Server.WebsocketBroker(callback)
 
-* ```options``` <i style="color: #00ff00;">&lt;Object&gt;</i> Options containing response events.
-  * ```ondata``` ```<Function>``` Callback function that receives client data
-  * ```onstart``` ```<function>``` Callback function that notifies the success of creating the Websocket connection.
+* ```options``` <i>&lt;Object&gt;</i> Options containing response events.
+  * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
+  * ```onstart``` <i>&lt;function&gt;</i> Callback function that notifies the success of creating the Websocket connection.
 
 ## Class: Server.CoapBroker
 
@@ -48,9 +48,9 @@ Server.CoapBroker.start();
 
 ### new Server.CoapBroker(callback)
 
-* ```options``` <Object> Options containing response events.
- * ondata <Function> Callback function that receives client data
- * onstart <function> Callback function that notifies the success of creating the Websocket connection.
+* ```options``` <i>&lt;Object&gt;</i> Options containing response events.
+  * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
+  * ```onstart``` <i>&lt;function&gt;</i> Callback function that notifies the success of creating the Websocket connection.
 
 ## Class: Server.WebsocketToCoapProxy
 
@@ -63,9 +63,9 @@ Server.WebsocketToCoapProxy.start();
 
 ### new Server.WebsocketToCoapProxy(callback)
 
-* ```options``` <Object> Options containing response events.
- * ondata <Function> Callback function that receives client data
- * onstart <function> Callback function that notifies the success of creating the Websocket connection.
+* ```options``` <i>&lt;Object&gt;</i> Options containing response events.
+  * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
+  * ```onstart``` <i>&lt;function&gt;</i> Callback function that notifies the success of creating the Websocket connection.
 
 ## Class: Server.CoapToWebsocketProxy
 
@@ -78,6 +78,6 @@ Server.CoapToWebsocketProxy.start();
 
 ### new Server.CoapToWebsocketProxy(callback)
 
-* ```options``` <Object> Options containing response events.
- * ondata <Function> Callback function that receives client data
- * onstart <function> Callback function that notifies the success of creating the Websocket connection.
+* ```options``` <i>&lt;Object&gt;</i> Options containing response events.
+  * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
+  * ```onstart``` <i>&lt;function&gt;</i> Callback function that notifies the success of creating the Websocket connection.
