@@ -31,7 +31,7 @@ var Server = require('wotcity.io').Server;
 Server.WebsocketBroker.start();
 ```
 
-### new Server.WebsocketBroker(callback)
+### Server.WebsocketBroker.start(callback)
 
 * ```options``` <i>&lt;Object&gt;</i> Options containing response events.
   * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
@@ -46,7 +46,7 @@ var Server = require('wotcity.io').Server;
 Server.CoapBroker.start();
 ```
 
-### new Server.CoapBroker(callback)
+### Server.CoapBroker.start(callback)
 
 * ```options``` <i>&lt;Object&gt;</i> Options containing response events.
   * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
@@ -61,7 +61,7 @@ var Server = require('wotcity.io').Server;
 Server.WebsocketToCoapProxy.start();
 ```
 
-### new Server.WebsocketToCoapProxy(callback)
+### Server.WebsocketToCoapProxy.start(callback)
 
 * ```options``` <i>&lt;Object&gt;</i> Options containing response events.
   * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
@@ -76,7 +76,7 @@ var Server = require('wotcity.io').Server;
 Server.CoapToWebsocketProxy.start();
 ```
 
-### new Server.CoapToWebsocketProxy(callback)
+### Server.CoapToWebsocketProxy.start(callback)
 
 * ```options``` <i>&lt;Object&gt;</i> Options containing response events.
   * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
