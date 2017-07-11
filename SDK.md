@@ -33,9 +33,9 @@ Server.WebsocketBroker.start();
 
 ### new Server.WebsocketBroker(callback)
 
-* ```options``` ```<Object>``` Options containing response events.
-  * ondata ```<Function>``` Callback function that receives client data
-  * onstart ```<function>``` Callback function that notifies the success of creating the Websocket connection.
+* ```options``` <i style="color: #00ff00;">&lt;Object&gt;</i> Options containing response events.
+  * ```ondata``` ```<Function>``` Callback function that receives client data
+  * ```onstart``` ```<function>``` Callback function that notifies the success of creating the Websocket connection.
 
 ## Class: Server.CoapBroker
 
