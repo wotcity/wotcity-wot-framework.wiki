@@ -24,8 +24,8 @@ Server.WebsocketBroker.start();
 
 * [Server.WebsocketBroker](#class-serverwebsocketbroker)
 * [Server.CoapBroker](#class-servercoapbroker)
-* [Server.WebsocketToCoapProxy](#class-websockettocoapbroker)
-* [Server.CoapToWebsocketProxy](#class-coaptowebsocketbroker)
+* [Server.WebsocketToCoapProxy](#class-websockettocoapproxy)
+* [Server.CoapToWebsocketProxy](#class-coaptowebsocketproxy)
 
 ## Class: Server.WebsocketBroker
 
