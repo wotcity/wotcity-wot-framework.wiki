@@ -174,3 +174,12 @@ Server.CoapToWebsocketProxy.start({
 	ondata: ondata
 });
 ```
+
+## REST APIs
+
+How to use the server REST APIs:
+
+* [WebSocketBroker](https://github.com/wotcity/wotcity-wot-framework/blob/master/docs/WebSocketBroker.md#usage)
+* [CoapBroker](https://github.com/wotcity/wotcity-wot-framework/blob/master/docs/CoapBroker.md#usage)
+* [WebsocketToCoapProxy](https://github.com/wotcity/wotcity-wot-framework/blob/master/docs/WebsocketToCoapProxy.md#usage)
+* [CoapToWebsocketProxy](https://github.com/wotcity/wotcity-wot-framework/blob/master/docs/CoapToWebsocketProxy.md#usage)
