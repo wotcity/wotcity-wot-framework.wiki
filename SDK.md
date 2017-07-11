@@ -42,6 +42,26 @@ Server.WebsocketBroker.start();
   * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
   * ```onstart``` <i>&lt;function&gt;</i> Callback function that notifies the success of creating the Websocket connection.
 
+```
+var Server = require('wotcity.io').Server;
+
+var ondata = function(payload) {
+	var obj = JSON.parse(payload.data);
+	var paths = payload.pathname.split('/');
+	var deviceId = paths[2];
+
+	console.log('[', deviceId, ']', payload.data);
+};
+
+var onstart = function(payload) {
+}
+
+Server.WebsocketBroker.start({
+	onstart: onstart,
+	ondata: ondata
+});
+```
+
 ## Class: Server.CoapBroker
 
 To start a CoAP broker server:
