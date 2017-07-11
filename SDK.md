@@ -42,6 +42,8 @@ Server.WebsocketBroker.start();
   * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
   * ```onstart``` <i>&lt;function&gt;</i> Callback function that notifies the success of creating the Websocket connection.
 
+Example:
+
 ```
 var Server = require('wotcity.io').Server;
 
@@ -77,6 +79,28 @@ Server.CoapBroker.start();
   * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
   * ```onstart``` <i>&lt;function&gt;</i> Callback function that notifies the success of creating the Websocket connection.
 
+Example:
+
+```
+var Server = require('wotcity.io').Server;
+
+var ondata = function(payload) {
+	var obj = JSON.parse(payload.data);
+	var paths = payload.pathname.split('/');
+	var deviceId = paths[2];
+
+	console.log('[', deviceId, ']', payload.data);
+};
+
+var onstart = function(payload) {
+}
+
+Server.CoapBroker.start({
+	onstart: onstart,
+	ondata: ondata
+});
+```
+
 ## Class: Server.WebsocketToCoapProxy
 
 To start a Websocket-to-CoAP protocol translation server:
@@ -92,6 +116,28 @@ Server.WebsocketToCoapProxy.start();
   * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
   * ```onstart``` <i>&lt;function&gt;</i> Callback function that notifies the success of creating the Websocket connection.
 
+Example:
+
+```
+var Server = require('wotcity.io').Server;
+
+var ondata = function(payload) {
+	var obj = JSON.parse(payload.data);
+	var paths = payload.pathname.split('/');
+	var deviceId = paths[2];
+
+	console.log('[', deviceId, ']', payload.data);
+};
+
+var onstart = function(payload) {
+}
+
+Server.WebsocketToCoapProxy.start({
+	onstart: onstart,
+	ondata: ondata
+});
+```
+
 ## Class: Server.CoapToWebsocketProxy
 
 To start a CoAP-to-Websocket protocol translation server:
@@ -106,3 +152,25 @@ Server.CoapToWebsocketProxy.start();
 * ```options``` <i>&lt;Object&gt;</i> Options containing response events.
   * ```ondata``` <i>&lt;Function&gt;</i> Callback function that receives client data
   * ```onstart``` <i>&lt;function&gt;</i> Callback function that notifies the success of creating the Websocket connection.
+
+Example:
+
+```
+var Server = require('wotcity.io').Server;
+
+var ondata = function(payload) {
+	var obj = JSON.parse(payload.data);
+	var paths = payload.pathname.split('/');
+	var deviceId = paths[2];
+
+	console.log('[', deviceId, ']', payload.data);
+};
+
+var onstart = function(payload) {
+}
+
+Server.CoapToWebsocketProxy.start({
+	onstart: onstart,
+	ondata: ondata
+});
+```
