@@ -1,4 +1,4 @@
-# SDK
+# Install
 
 How to use ```wotcity.io``` as the application server SDK.
 
