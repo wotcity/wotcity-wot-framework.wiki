@@ -22,7 +22,7 @@ Server.WebsocketBroker.start();
 
 # APIs
 
-* [Server.WebsocketBroker](Class: Server.WebsocketBroker)
+* (Server.WebsocketBroker)[Class: Server.WebsocketBroker]
 
 ## Class: Server.WebsocketBroker
 
